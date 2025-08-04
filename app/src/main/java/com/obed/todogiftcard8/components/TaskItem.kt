@@ -26,7 +26,7 @@ import com.obed.todogiftcard8.dataModel.Task
 @Composable
 fun TaskItem(
     task: Task,
-    onEditClick: () -> Unit,
+    onEditClick: (Any?) -> Unit,
     onDeleteClick: () -> Unit,
     onToggleComplete: () -> Unit
 ) {
